@@ -10,7 +10,8 @@
   "context": "Industrial Training · Pipelines Division",
   "organization": "Indian Oil Corporation Ltd.",
   "certificateLabel": "Certificate & Report",
-  "certificateUrl": "https://github.com/RustyUjjwal/IOCL-SERPL-Internship",
+  "certificateUrl": "https://rustyujjwal.github.io/IOCL-SERPL-Internship/",
+  "certificatePdfUrl": "https://rustyujjwal.github.io/IOCL-SERPL-Internship/IOCL-internship-certificate.pdf",
   "repoUrl": "https://github.com/RustyUjjwal/IOCL-SERPL-Internship",
   "featured": false,
   "image": "../figures/switchyard.jpg",
@@ -179,19 +180,99 @@
   "stackup": {
     "totalThickness": "Industrial Training Study",
     "finish": "Field Documentation & Report",
-    "impedanceTarget": "33 kV Pipeline Pump Station",
+    "impedanceTarget": "33 kV supply → 33/6 kV transformer → 6 kV motors and 6 kV/440 V transformer → 440 V 3ph and 220v 1ph loads",
     "layers": [
-      { "name": "Power Level", "kind": "copper", "material": "33 kV Switchyard & Xfmr", "thickness": "OLTC/Busbar", "role": "Primary substation, CT/PT metering, and feeder distribution" },
-      { "name": "Protection", "kind": "dielectric", "material": "Relays, NGR & HVWS", "thickness": "CEA Spec", "role": "Fault current limiting, surge protection, and deluge fire safety" },
-      { "name": "Control Level", "kind": "copper", "material": "PLC & VFD Cabinets", "thickness": "I/O Racks", "role": "Start/stop sequencing, speed control, and alarm logic" },
-      { "name": "Supervisory", "kind": "copper", "material": "SCADA HMI Desk", "thickness": "Real-Time", "role": "Centralized status telemetry, P&IDs, and operator controls" }
+      { "name": "33 kV / 6 kV", "kind": "copper", "material": "Switchyard Transformer", "thickness": "Step-Down", "role": "The pumping station receives power at 33 kV. A 33 kV/6 kV step-down transformer in the switchyard reduces it to 6 kV (with OLTC, WTI/OTI, CT/PT metering, and feeder distribution)." },
+      { "name": "6 kV Motors", "kind": "copper", "material": "Motor Shed Area", "thickness": "Pump Drive", "role": "The 6 kV supply runs the motors, which drive the pumps. The motors are installed in the motor shed area." },
+      { "name": "6 kV / 440 V", "kind": "copper", "material": "Step-Down Transformer", "thickness": "440 V / 220 V", "role": "A second step-down transformer converts 6 kV to 440 V to supply the basic equipment and daily power needs of the station (440 V 3ph and 220v 1ph loads)." },
+      { "name": "DC Battery", "kind": "dielectric", "material": "Battery Room", "thickness": "DC Supply", "role": "A DC battery set supplies the digital meters and protective relays. The batteries are kept in a separate battery room." },
+      { "name": "Protection", "kind": "dielectric", "material": "Relays, NGR & HVWS", "thickness": "CEA Spec", "role": "Fault current limiting, surge protection, and deluge fire safety across the switchyard and transformer bays." },
+      { "name": "VFD Control", "kind": "dielectric", "material": "VFD Room", "thickness": "Speed Control", "role": "The VFD is installed in the VFD room. It controls motor speed by varying the frequency and voltage of the supply." },
+      { "name": "Control Level", "kind": "copper", "material": "PLC Cabinets", "thickness": "I/O Racks", "role": "Start/stop sequencing, interlocks, permissives, and alarm logic coordinating pump operations." },
+      { "name": "Supervisory", "kind": "copper", "material": "SCADA HMI Desk", "thickness": "Real-Time", "role": "Centralized status telemetry, P&IDs, and operator controls." }
     ],
     "bom": [
-      { "designator": "T1", "mpn": "33 kV Power Transformer", "pkg": "Switchyard", "role": "OLTC, WTI/OTI & NGR Equipped", "qty": 1, "unitInr": 0 },
+      { "designator": "T1", "mpn": "33 kV/6 kV step-down transformer", "pkg": "Switchyard", "role": "Steps 33 kV down to 6 kV for running motors (OLTC, WTI/OTI & NGR)", "qty": 1, "unitInr": 0 },
+      { "designator": "T2", "mpn": "6 kV/440 V step-down transformer", "pkg": "Not specified", "role": "Basic equipment and daily supply", "qty": 1, "unitInr": 0 },
+      { "designator": "M1", "mpn": "6 kV motors", "pkg": "Motor shed area", "role": "Run the pumps", "qty": 1, "unitInr": 0 },
+      { "designator": "DC1", "mpn": "DC battery set", "pkg": "Battery room", "role": "Supplies digital meters and relays", "qty": 1, "unitInr": 0 },
+      { "designator": "VFD1", "mpn": "VFD", "pkg": "VFD room", "role": "Controls motor speed", "qty": 1, "unitInr": 0 },
       { "designator": "PLC1", "mpn": "Industrial PLC Rack", "pkg": "DIN-Rail", "role": "Motor Interlock & Sequencing", "qty": 1, "unitInr": 0 },
-      { "designator": "VFD1", "mpn": "Industrial Pump VFD", "pkg": "Cabinet", "role": "Controlled Pump Start / Speed", "qty": 1, "unitInr": 0 },
       { "designator": "HMI1", "mpn": "SCADA Operator Screen", "pkg": "Control Room", "role": "Live I/O & Alarm Monitoring", "qty": 1, "unitInr": 0 },
-      { "designator": "HVWS1", "mpn": "Deluge Valve Skid", "pkg": "Yard", "role": "Transformer Fire Protection", "qty": 1, "unitInr": 0 }
+      { "designator": "HVWS1", "mpn": "Deluge Valve Skid", "pkg": "Yard", "role": "Transformer Fire Protection", "qty": 1, "unitInr": 0 },
+      { "designator": "HVWS2", "mpn": "HVWS system (33 kV transformer)", "pkg": "Switchyard", "role": "High Velocity Water Spray fire protection for 33 kV transformer", "qty": 1, "unitInr": 0 }
     ]
-  }
+  },
+  "equipmentCatalog": [
+    {
+      "category": "Switchyard and power equipment",
+      "items": [
+        { "name": "Busbar", "usage": "Collects power from incoming feeders and distributes it to outgoing circuits" },
+        { "name": "Transformer", "usage": "Steps voltage up or down at the same frequency" },
+        { "name": "Neutral grounding resistor (NGR)", "usage": "Limits earth fault current to a level relays can still detect" },
+        { "name": "Tap changer (NLTC, OLTC)", "usage": "Changes the transformer turns ratio to regulate voltage" },
+        { "name": "Oil temperature indicator (OTI)", "usage": "Monitors oil temperature; controls cooling, alarm and trip" },
+        { "name": "Winding temperature indicator (WTI)", "usage": "Estimates winding hot-spot temperature; controls cooling, alarm and trip" },
+        { "name": "Current transformer (CT)", "usage": "Scales high current down to 1 A or 5 A for meters and relays, with isolation" },
+        { "name": "Potential transformer (PT)", "usage": "Scales high voltage down to 110 or 120 V for meters and relays" },
+        { "name": "Metering transformers", "usage": "High-accuracy CTs and PTs for billing and load monitoring" },
+        { "name": "Isolator (disconnector)", "usage": "Gives a visible break for maintenance; operated only off load" },
+        { "name": "Earthing switch", "usage": "Grounds a de-energised section and discharges trapped or induced voltage" },
+        { "name": "Lightning arrester", "usage": "Diverts lightning and switching surges to earth" },
+        { "name": "Feeder system", "usage": "Carries power from the substation to loads (radial, ring, parallel, mesh)" },
+        { "name": "Protective relays", "usage": "Detect faults and send trip signals to breakers (overcurrent, differential, distance, Buchholz and others)" },
+        { "name": "Circuit breaker (ACB, VCB, OCB, SF6, MCB, MCCB, RCCB)", "usage": "Interrupts load and fault current and extinguishes the arc" },
+        { "name": "Earth pit and earthing system", "usage": "Provides a low-impedance path to ground for fault and lightning current" },
+        { "name": "Diesel generator", "usage": "Supplies backup or primary power" },
+        { "name": "Capacitor bank", "usage": "Supplies leading reactive power to improve power factor" }
+      ]
+    },
+    {
+      "category": "Motors and drives",
+      "items": [
+        { "name": "Electric motors (DC, AC, special purpose)", "usage": "Convert electrical energy into mechanical energy" },
+        { "name": "Variable frequency drive (VFD)", "usage": "Controls motor speed and torque by varying frequency and voltage; gives soft start" },
+        { "name": "VCB", "usage": "Supply and protect each VFD" },
+        { "name": "Isolators", "usage": "Connect a VFD output to a motor; not for breaking current" },
+        { "name": "Castell locks", "usage": "Key interlocks that stop one motor being fed by two VFDs" }
+      ]
+    },
+    {
+      "category": "Measuring instruments",
+      "items": [
+        { "name": "Clamp meter", "usage": "Measures current without breaking the circuit; also voltage and resistance" },
+        { "name": "Multimeter", "usage": "Measures voltage, current and resistance" },
+        { "name": "Earth tester", "usage": "Measures earth connection resistance" },
+        { "name": "Light meter", "usage": "Measures illumination level" },
+        { "name": "Insulation tester", "usage": "Measures insulation resistance to find leakage or deterioration" }
+      ]
+    },
+    {
+      "category": "Pipeline and process equipment",
+      "items": [
+        { "name": "Valves", "usage": "Start, stop, throttle or direct flow and relieve pressure" },
+        { "name": "Pumps (dynamic, positive displacement)", "usage": "Move fluid by converting mechanical energy into hydraulic energy" },
+        { "name": "Pigs (utility, cleaning, inspection, specialty)", "usage": "Clean, inspect, gauge, dewater and separate batches inside the pipeline" },
+        { "name": "Pig launcher and receiver", "usage": "Insert and retrieve pigs" }
+      ]
+    },
+    {
+      "category": "Automation and control",
+      "items": [
+        { "name": "PLC", "usage": "Reads inputs, runs programmed logic and drives outputs" },
+        { "name": "SCADA", "usage": "Monitors and controls processes remotely from a central system" },
+        { "name": "HMI", "usage": "Lets operators view data and alarms and send commands" },
+        { "name": "RTU", "usage": "Collects field data and sends commands at remote sites" }
+      ]
+    },
+    {
+      "category": "Fire protection",
+      "items": [
+        { "name": "High velocity water spray (HVWS) system", "usage": "Extinguishes oil and equipment fires by emulsification, cooling and smothering" },
+        { "name": "Deluge valve", "usage": "Holds back water and releases it to all nozzles when a fire is detected" },
+        { "name": "Fire detectors (e.g. quartzoid bulb)", "usage": "Sense heat or flame and trigger the deluge valve" },
+        { "name": "Spray nozzles (projectors)", "usage": "Deliver the high-velocity cone of water" }
+      ]
+    }
+  ]
 }
