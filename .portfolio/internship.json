@@ -1,0 +1,197 @@
+{
+  "id": "iocl-serpl-plc-scada",
+  "title": "Industrial Pump Station PLC, VFD & SCADA Study",
+  "category": "Control & PLC",
+  "status": "Field Study",
+  "year": "2025",
+  "period": "5 June – 12 July 2025",
+  "role": "Industrial Trainee — Internship",
+  "location": "SERPL, Bhubaneswar Pump Station (Jatni)",
+  "context": "Industrial Training · Pipelines Division",
+  "organization": "Indian Oil Corporation Ltd.",
+  "certificateLabel": "Certificate & Report",
+  "certificateUrl": "https://github.com/RustyUjjwal/IOCL-SERPL-Internship",
+  "repoUrl": "https://github.com/RustyUjjwal/IOCL-SERPL-Internship",
+  "featured": false,
+  "image": "../figures/plc.jpeg",
+  "imageAlt": "Industrial PLC control panel at IOCL SERPL Bhubaneswar Pump Station (Jatni)",
+  "gallery": [
+    {
+      "src": "../figures/plc.jpeg",
+      "alt": "PLC control panel inside IOCL SERPL pump station",
+      "label": "PLC Panel",
+      "caption": "PLC-based motor control panel coordinating pump interlocks, permissives, and sequential start/stop logic."
+    },
+    {
+      "src": "../figures/vfd.png",
+      "alt": "Variable frequency drive (VFD) cabinet for pipeline pump motor control",
+      "label": "VFD Drive",
+      "caption": "Variable frequency drive panel governing pipeline pump soft-start, speed ramping, and flow control."
+    },
+    {
+      "src": "../figures/SCADA.jpg",
+      "alt": "SCADA operator HMI workstation at IOCL SERPL control room",
+      "label": "SCADA HMI",
+      "caption": "SCADA operator station displaying real-time station I/O telemetry, alarms, and pipeline pump sequencing."
+    },
+    {
+      "src": "../figures/33kvsubstation.jpg",
+      "alt": "33 kV substation switchyard layout at IOCL SERPL Jatni",
+      "label": "33 kV Switchyard",
+      "caption": "33 kV substation switchyard supplying station busbars, feeders, and power transformers."
+    },
+    {
+      "src": "../figures/breakerwithct.jpeg",
+      "alt": "Circuit breaker with current transformer bay inside the 33 kV substation",
+      "label": "Breaker & CT",
+      "caption": "Circuit breaker and current transformer assembly protecting incoming and outgoing feeders."
+    },
+    {
+      "src": "../figures/ctptisolator.jpg",
+      "alt": "CT, PT and isolator bay in the 33 kV switchyard",
+      "label": "CT / PT & Isolator",
+      "caption": "Measurement transformer (CT/PT) and air-break isolator bay used for metering and safe maintenance isolation."
+    },
+    {
+      "src": "../figures/xmerwithhvws.jpg",
+      "alt": "Power transformer equipped with High Velocity Water Spray (HVWS) fire protection piping",
+      "label": "Transformer & HVWS",
+      "caption": "Station power transformer protected by High Velocity Water Spray (HVWS) fire suppression rings."
+    },
+    {
+      "src": "../figures/tapchanger.jpg",
+      "alt": "On-load tap changer (OLTC) unit mounted on the power transformer",
+      "label": "OLTC Tap Changer",
+      "caption": "On-load tap changer (OLTC) mechanism regulating transformer secondary voltage under load."
+    },
+    {
+      "src": "../figures/wtinoti.jpg",
+      "alt": "Winding and oil temperature indicators (WTI/OTI) on the station transformer",
+      "label": "WTI / OTI",
+      "caption": "Winding and oil temperature indicators (WTI/OTI) providing thermal alarm and trip supervision."
+    },
+    {
+      "src": "../figures/ngr.jpg",
+      "alt": "Neutral grounding resistor (NGR) enclosure for transformer earth-fault current limiting",
+      "label": "NGR Earthing",
+      "caption": "Neutral grounding resistor (NGR) limiting fault current during single-line-to-ground events."
+    },
+    {
+      "src": "../figures/surgecounter.jpg",
+      "alt": "Surge counter and leakage current meter under a 33 kV lightning arrester",
+      "label": "Surge Counter",
+      "caption": "Surge counter tracking lightning arrester discharge events and leakage current health."
+    },
+    {
+      "src": "../figures/delugevalve.jpg",
+      "alt": "HVWS deluge valve assembly for transformer fire protection",
+      "label": "HVWS Deluge Valve",
+      "caption": "High Velocity Water Spray (HVWS) deluge valve skid supporting transformer fire safety compliance."
+    },
+    {
+      "src": "../figures/PIG.jpg",
+      "alt": "Pipeline inspection gauge (PIG) equipment at IOCL SERPL",
+      "label": "Pipeline PIG",
+      "caption": "Pipeline inspection gauge (PIG) assembly used for internal cleaning and integrity monitoring."
+    }
+  ],
+  "summary": "Hands-on industrial training at IOCL SERPL Bhubaneswar Pump Station (Jatni) from 5 June to 12 July 2025, covering the 33 kV substation, power transformer auxiliaries (OLTC, WTI/OTI, NGR), protection relays, PLC motor control panels, SCADA I/O and HMI configuration, VFD pump sequencing, and HVWS fire protection.",
+  "challenge": "Petroleum pipeline pumping stations require uninterrupted 33 kV supply, coordinated protection and earthing schemes, reliable VFD/PLC pump sequencing, and strict CEA electrical and HVWS fire safety compliance.",
+  "architecture": "Documented the complete station chain from 33 kV switchyard bays (busbars, feeders, circuit breakers, isolators, CT/PT, lightning arresters & surge counters) through power transformers (OLTC, WTI/OTI, NGR) into protective relays, PLC ladder-logic racks, VFD pump drives, and SCADA operator HMIs alongside P&IDs and pipeline pigging.",
+  "validation": "Completed a comprehensive technical training report and slide deck reviewed under Mr. B. L. Praveen, Operations Manager, covering earthing grids, HVWS deluge protection, work permit procedures, and CEA safety regulations.",
+  "specs": [
+    { "label": "Facility", "value": "SERPL Pump Station, Jatni" },
+    { "label": "Duration", "value": "5 June – 12 July 2025" },
+    { "label": "Substation", "value": "33 kV Switchyard · OLTC · NGR" },
+    { "label": "Control Systems", "value": "PLC Panels · SCADA HMI · VFD" },
+    { "label": "Protection", "value": "Relays · HVWS · Surge Arresters" },
+    { "label": "Guidance", "value": "Mr. B. L. Praveen · Ops Manager" }
+  ],
+  "tools": ["PLC Ladder Logic", "SCADA HMI", "VFD Control", "AutoCAD Electrical"],
+  "standards": ["CEA Safety Regulations", "HVWS Fire Protection", "Work Permit System"],
+  "outcome": "Completed certified industrial training at IOCL SERPL with full technical report, presentation deck, certificate, and 13 documented site photographs.",
+  "blockDiagram": {
+    "stackupNote": "SERPL Pump Station Chain · 33 kV Switchyard -> Transformer/NGR -> Relay & PLC/VFD -> SCADA HMI",
+    "nodes": [
+      {
+        "id": "xfmr",
+        "label": "33 kV Switchyard & Xfmr",
+        "sublabel": "OLTC · CT/PT · Breakers",
+        "domain": "power",
+        "x": 40,
+        "y": 65,
+        "w": 220,
+        "h": 92,
+        "detail": "33 kV busbars, feeders, isolators, breakers, lightning arresters/surge counters, and power transformer with OLTC and WTI/OTI."
+      },
+      {
+        "id": "relay",
+        "label": "Protection, NGR & HVWS",
+        "sublabel": "Relays · Earthing · Deluge",
+        "domain": "analog",
+        "x": 40,
+        "y": 265,
+        "w": 220,
+        "h": 92,
+        "detail": "Neutral grounding resistor (NGR), earthing grid, protective relays, and HVWS deluge fire suppression under CEA regulations."
+      },
+      {
+        "id": "plc",
+        "label": "PLC Motor Control",
+        "sublabel": "I/O Interlocks & Logic",
+        "domain": "digital",
+        "x": 375,
+        "y": 165,
+        "w": 225,
+        "h": 96,
+        "detail": "Ladder-logic interlocks coordinating pump readiness, safety permissives, and sequential start/stop commands."
+      },
+      {
+        "id": "vfd",
+        "label": "VFD Pump Drives",
+        "sublabel": "Soft Start & Speed Ramp",
+        "domain": "power",
+        "x": 705,
+        "y": 65,
+        "w": 245,
+        "h": 92,
+        "detail": "Variable Frequency Drives controlling pipeline motor torque, ramp profiles, and process flow stability."
+      },
+      {
+        "id": "scada",
+        "label": "SCADA Operator HMI",
+        "sublabel": "Monitoring & P&ID Alarms",
+        "domain": "io",
+        "x": 705,
+        "y": 265,
+        "w": 245,
+        "h": 92,
+        "detail": "Centralized I/O visualization for feeder status, valve/pump state, trip diagnostics, P&IDs, and pipeline operations."
+      }
+    ],
+    "edges": [
+      { "from": "xfmr", "to": "vfd", "label": "3-Phase Power", "kind": "power" },
+      { "from": "relay", "to": "plc", "label": "Trip Interlocks", "kind": "isolated" },
+      { "from": "plc", "to": "vfd", "label": "Start / Speed Cmd", "kind": "signal" },
+      { "from": "plc", "to": "scada", "label": "Station I/O", "kind": "signal" }
+    ]
+  },
+  "stackup": {
+    "totalThickness": "Industrial Training Study",
+    "finish": "Field Documentation & Report",
+    "impedanceTarget": "33 kV Pipeline Pump Station",
+    "layers": [
+      { "name": "Power Level", "kind": "copper", "material": "33 kV Switchyard & Xfmr", "thickness": "OLTC/Busbar", "role": "Primary substation, CT/PT metering, and feeder distribution" },
+      { "name": "Protection", "kind": "dielectric", "material": "Relays, NGR & HVWS", "thickness": "CEA Spec", "role": "Fault current limiting, surge protection, and deluge fire safety" },
+      { "name": "Control Level", "kind": "copper", "material": "PLC & VFD Cabinets", "thickness": "I/O Racks", "role": "Start/stop sequencing, speed control, and alarm logic" },
+      { "name": "Supervisory", "kind": "copper", "material": "SCADA HMI Desk", "thickness": "Real-Time", "role": "Centralized status telemetry, P&IDs, and operator controls" }
+    ],
+    "bom": [
+      { "designator": "T1", "mpn": "33 kV Power Transformer", "pkg": "Switchyard", "role": "OLTC, WTI/OTI & NGR Equipped", "qty": 1, "unitInr": 0 },
+      { "designator": "PLC1", "mpn": "Industrial PLC Rack", "pkg": "DIN-Rail", "role": "Motor Interlock & Sequencing", "qty": 1, "unitInr": 0 },
+      { "designator": "VFD1", "mpn": "Industrial Pump VFD", "pkg": "Cabinet", "role": "Controlled Pump Start / Speed", "qty": 1, "unitInr": 0 },
+      { "designator": "HMI1", "mpn": "SCADA Operator Screen", "pkg": "Control Room", "role": "Live I/O & Alarm Monitoring", "qty": 1, "unitInr": 0 },
+      { "designator": "HVWS1", "mpn": "Deluge Valve Skid", "pkg": "Yard", "role": "Transformer Fire Protection", "qty": 1, "unitInr": 0 }
+    ]
+  }
+}
