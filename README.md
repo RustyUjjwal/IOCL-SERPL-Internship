@@ -35,7 +35,7 @@ My report, slides, certificate and site photos from industrial training with Ind
 
 | Switchyard | Breaker with CT | CT/PT with isolator |
 | :---: | :---: | :---: |
-| <img src="./figures/33kvsubstation.jpg" width="260" alt="33 kV substation switchyard"> | <img src="./figures/breakerwithct.jpeg" width="260" alt="Circuit breaker with current transformer"> | <img src="./figures/ctptisolator.jpg" width="260" alt="CT, PT and isolator bay"> |
+| <img src="./figures/switchyard.jpg" width="260" alt="33 kV substation switchyard"> | <img src="./figures/breakerwithct.jpeg" width="260" alt="Circuit breaker with current transformer"> | <img src="./figures/ctptisolator.jpg" width="260" alt="CT, PT and isolator bay"> |
 
 | CT, PT and breaker | CT and PT | Surge counter |
 | :---: | :---: | :---: |
