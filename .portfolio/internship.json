@@ -14,83 +14,83 @@
   "certificatePdfUrl": "https://rustyujjwal.github.io/IOCL-SERPL-Internship/IOCL-internship-certificate.pdf",
   "repoUrl": "https://github.com/RustyUjjwal/IOCL-SERPL-Internship",
   "featured": false,
-  "image": "../figures/switchyard.jpg",
+  "image": "../figures/switchyard.webp",
   "imageAlt": "33 kV substation switchyard at IOCL SERPL Bhubaneswar Pump Station (Jatni)",
   "gallery": [
     {
-      "src": "../figures/switchyard.jpg",
+      "src": "../figures/switchyard.webp",
       "alt": "33 kV substation switchyard layout at IOCL SERPL Jatni",
       "label": "33 kV Switchyard",
       "caption": "33 kV substation switchyard supplying station busbars, feeders, and power transformers."
     },
     {
-      "src": "../figures/plc.jpeg",
+      "src": "../figures/plc.webp",
       "alt": "PLC control panel inside IOCL SERPL pump station",
       "label": "PLC Panel",
       "caption": "PLC-based motor control panel coordinating pump interlocks, permissives, and sequential start/stop logic."
     },
     {
-      "src": "../figures/vfd.png",
+      "src": "../figures/vfd.webp",
       "alt": "Variable frequency drive (VFD) cabinet for pipeline pump motor control",
       "label": "VFD Drive",
       "caption": "Variable frequency drive panel governing pipeline pump soft-start, speed ramping, and flow control."
     },
     {
-      "src": "../figures/SCADA.jpg",
+      "src": "../figures/SCADA.webp",
       "alt": "SCADA operator HMI workstation at IOCL SERPL control room",
       "label": "SCADA HMI",
       "caption": "SCADA operator station displaying real-time station I/O telemetry, alarms, and pipeline pump sequencing."
     },
     {
-      "src": "../figures/breakerwithct.jpeg",
+      "src": "../figures/breakerwithct.webp",
       "alt": "Circuit breaker with current transformer bay inside the 33 kV substation",
       "label": "Breaker & CT",
       "caption": "Circuit breaker and current transformer assembly protecting incoming and outgoing feeders."
     },
     {
-      "src": "../figures/ctptisolator.jpg",
+      "src": "../figures/ctptisolator.webp",
       "alt": "CT, PT and isolator bay in the 33 kV switchyard",
       "label": "CT / PT & Isolator",
       "caption": "Measurement transformer (CT/PT) and air-break isolator bay used for metering and safe maintenance isolation."
     },
     {
-      "src": "../figures/xmerwithhvws.jpg",
+      "src": "../figures/xmerwithhvws.webp",
       "alt": "Power transformer equipped with High Velocity Water Spray (HVWS) fire protection piping",
       "label": "Transformer & HVWS",
       "caption": "Station power transformer protected by High Velocity Water Spray (HVWS) fire suppression rings."
     },
     {
-      "src": "../figures/tapchanger.jpg",
+      "src": "../figures/tapchanger.webp",
       "alt": "On-load tap changer (OLTC) unit mounted on the power transformer",
       "label": "OLTC Tap Changer",
       "caption": "On-load tap changer (OLTC) mechanism regulating transformer secondary voltage under load."
     },
     {
-      "src": "../figures/wtinoti.jpg",
+      "src": "../figures/wtinoti.webp",
       "alt": "Winding and oil temperature indicators (WTI/OTI) on the station transformer",
       "label": "WTI / OTI",
       "caption": "Winding and oil temperature indicators (WTI/OTI) providing thermal alarm and trip supervision."
     },
     {
-      "src": "../figures/ngr.jpg",
+      "src": "../figures/ngr.webp",
       "alt": "Neutral grounding resistor (NGR) enclosure for transformer earth-fault current limiting",
       "label": "NGR Earthing",
       "caption": "Neutral grounding resistor (NGR) limiting fault current during single-line-to-ground events."
     },
     {
-      "src": "../figures/surgecounter.jpg",
+      "src": "../figures/surgecounter.webp",
       "alt": "Surge counter and leakage current meter under a 33 kV lightning arrester",
       "label": "Surge Counter",
       "caption": "Surge counter tracking lightning arrester discharge events and leakage current health."
     },
     {
-      "src": "../figures/delugevalve.jpg",
+      "src": "../figures/delugevalve.webp",
       "alt": "HVWS deluge valve assembly for transformer fire protection",
       "label": "HVWS Deluge Valve",
       "caption": "High Velocity Water Spray (HVWS) deluge valve skid supporting transformer fire safety compliance."
     },
     {
-      "src": "../figures/PIG.jpg",
+      "src": "../figures/PIG.webp",
       "alt": "Pipeline inspection gauge (PIG) equipment at IOCL SERPL",
       "label": "Pipeline PIG",
       "caption": "Pipeline inspection gauge (PIG) assembly used for internal cleaning and integrity monitoring."
