@@ -29,37 +29,37 @@ My report, slides, certificate and site photos from industrial training with Ind
 
 | PLC panel | VFD | SCADA HMI |
 | :---: | :---: | :---: |
-| <img src="./figures/plc.jpeg" width="260" alt="PLC control panel"> | <img src="./figures/vfd.png" width="260" alt="Variable frequency drive panel"> | <img src="./figures/SCADA.jpg" width="260" alt="SCADA operator station"> |
+| <img src="./figures/plc.webp" width="260" alt="PLC control panel"> | <img src="./figures/vfd.png" width="260" alt="Variable frequency drive panel"> | <img src="./figures/SCADA.webp" width="260" alt="SCADA operator station"> |
 
 ### 33 kV substation and switchgear
 
 | Switchyard | Breaker with CT | CT/PT with isolator |
 | :---: | :---: | :---: |
-| <img src="./figures/switchyard.jpg" width="260" alt="33 kV substation switchyard"> | <img src="./figures/breakerwithct.jpeg" width="260" alt="Circuit breaker with current transformer"> | <img src="./figures/ctptisolator.jpg" width="260" alt="CT, PT and isolator bay"> |
+| <img src="./figures/switchyard.webp" width="260" alt="33 kV substation switchyard"> | <img src="./figures/breakerwithct.webp" width="260" alt="Circuit breaker with current transformer"> | <img src="./figures/ctptisolator.webp" width="260" alt="CT, PT and isolator bay"> |
 
 | CT, PT and breaker | CT and PT | Surge counter |
 | :---: | :---: | :---: |
-| <img src="./figures/ctptnbreaker.jpeg" width="260" alt="CT, PT and circuit breaker"> | <img src="./figures/ctnpt.jpeg" width="260" alt="Current and potential transformers"> | <img src="./figures/surgecounter.jpg" width="260" alt="Surge counter"> |
+| <img src="./figures/ctptnbreaker.webp" width="260" alt="CT, PT and circuit breaker"> | <img src="./figures/ctnpt.webp" width="260" alt="Current and potential transformers"> | <img src="./figures/surgecounter.webp" width="260" alt="Surge counter"> |
 
 | Isolator | Isolator |
 | :---: | :---: |
-| <img src="./figures/isolator.jpg" width="260" alt="Isolator"> | <img src="./figures/isolator.jpeg" width="260" alt="Isolator, second photo"> |
+| <img src="./figures/isolator.webp" width="260" alt="Isolator"> | <img src="./figures/isolator.webp" width="260" alt="Isolator, second photo"> |
 
 ### Transformer, protection and earthing
 
 | Transformer with HVWS | Tap changer |
 | :---: | :---: |
-| <img src="./figures/xmerwithhvws.jpg" width="320" alt="Power transformer with HVWS protection"> | <img src="./figures/tapchanger.jpg" width="320" alt="Transformer tap changer"> |
+| <img src="./figures/xmerwithhvws.webp" width="320" alt="Power transformer with HVWS protection"> | <img src="./figures/tapchanger.webp" width="320" alt="Transformer tap changer"> |
 
 | WTI/OTI indicators | Neutral grounding resistor |
 | :---: | :---: |
-| <img src="./figures/wtinoti.jpg" width="320" alt="Winding and oil temperature indicators"> | <img src="./figures/ngr.jpg" width="320" alt="Neutral grounding resistor"> |
+| <img src="./figures/wtinoti.webp" width="320" alt="Winding and oil temperature indicators"> | <img src="./figures/ngr.webp" width="320" alt="Neutral grounding resistor"> |
 
 ### Pipeline operations and fire safety
 
 | Pipeline inspection gauge (PIG) | HVWS deluge valve |
 | :---: | :---: |
-| <img src="./figures/PIG.jpg" width="320" alt="Pipeline inspection gauge"> | <img src="./figures/delugevalve.jpg" width="320" alt="HVWS deluge valve assembly"> |
+| <img src="./figures/PIG.webp" width="320" alt="Pipeline inspection gauge"> | <img src="./figures/delugevalve.webp" width="320" alt="HVWS deluge valve assembly"> |
 
 ## Repository layout
 
