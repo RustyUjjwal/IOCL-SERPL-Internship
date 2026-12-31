@@ -37,13 +37,9 @@ My report, slides, certificate and site photos from industrial training with Ind
 | :---: | :---: | :---: |
 | <img src="./figures/switchyard.webp" width="260" alt="33 kV substation switchyard"> | <img src="./figures/breakerwithct.webp" width="260" alt="Circuit breaker with current transformer"> | <img src="./figures/ctptisolator.webp" width="260" alt="CT, PT and isolator bay"> |
 
-| CT, PT and breaker | CT and PT | Surge counter |
+| CT, PT and breaker | Surge counter | Isolator |
 | :---: | :---: | :---: |
-| <img src="./figures/ctptnbreaker.webp" width="260" alt="CT, PT and circuit breaker"> | <img src="./figures/ctnpt.webp" width="260" alt="Current and potential transformers"> | <img src="./figures/surgecounter.webp" width="260" alt="Surge counter"> |
-
-| Isolator | Isolator |
-| :---: | :---: |
-| <img src="./figures/isolator.webp" width="260" alt="Isolator"> | <img src="./figures/isolator.webp" width="260" alt="Isolator, second photo"> |
+| <img src="./figures/ctptnbreaker.webp" width="260" alt="CT, PT and circuit breaker"> |<img src="./figures/surgecounter.webp" width="260" alt="Surge counter"> | <img src="./figures/isolator.webp" width="260" alt="Isolator, second photo"> |
 
 ### Transformer, protection and earthing
 
