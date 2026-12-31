@@ -29,7 +29,7 @@ My report, slides, certificate and site photos from industrial training with Ind
 
 | PLC panel | VFD | SCADA HMI |
 | :---: | :---: | :---: |
-| <img src="./figures/plc.webp" width="260" alt="PLC control panel"> | <img src="./figures/vfd.png" width="260" alt="Variable frequency drive panel"> | <img src="./figures/SCADA.webp" width="260" alt="SCADA operator station"> |
+| <img src="./figures/plc.webp" width="260" alt="PLC control panel"> | <img src="./figures/vfd.webp" width="260" alt="Variable frequency drive panel"> | <img src="./figures/SCADA.webp" width="260" alt="SCADA operator station"> |
 
 ### 33 kV substation and switchgear
 
